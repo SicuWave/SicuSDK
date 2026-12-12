@@ -2,6 +2,8 @@
 
 The AI API provides text and image analysis. It uses a credential separate from the Hosting API key.
 
+The default issuance limit is one active AI API key per account. All non-unlimited AI keys on the same account share a quota of 30 requests per 60 seconds. Unlimited keys bypass this quota. Exceeding the quota returns `429` and may include `Retry-After`.
+
 ## Base URL and authentication
 
 ```text
@@ -14,7 +16,7 @@ Send the AI API key as a Bearer token. The SDK sets this credential for `analyze
 Authorization: Bearer <ai-api-key>
 ```
 
-The effective request quota is determined by the credential. When the quota is exceeded, the API returns `429` and may include `Retry-After`.
+When the quota is exceeded, the API returns `429` and may include `Retry-After`.
 
 ## Text analysis
 

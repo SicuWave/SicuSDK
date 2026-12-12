@@ -103,6 +103,7 @@ Use the async context manager or call `await api.close()` when finished.
 - `RateLimitError`: HTTP 429; `retry_after` contains the server's `Retry-After` value when provided
 
 Hosting API keys are limited to 30 requests per 60 seconds. If a request is rate-limited, wait for the provided retry interval before trying again. Check other errors instead of retrying them blindly.
+The default limit is one active AI API key per account. All non-unlimited AI keys on the same account share a quota of 30 requests per 60 seconds.
 
 ## API references
 
