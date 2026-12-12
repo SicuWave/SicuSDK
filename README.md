@@ -20,7 +20,7 @@ Editable mode makes the local SDK source importable without copying it. Run the 
 ### Hosting API key
 
 1. Sign in to the Hosting dashboard with your Discord account.
-2. Open **API 토큰** at `/host/api/`.
+2. Open **API 키 관리** at `/host/api/`.
 3. Create a key and select only the scopes your application needs:
    - `read`: bot list, details, statistics, and console
    - `control`: start, restart, stop, and kill
@@ -32,7 +32,7 @@ Each user can have one active Hosting API key. Revoke the current key before iss
 
 ### AI API key
 
-AI analysis uses a separate key. An administrator issues it from **관리자 패널 → AI/모델 설정**. The administrator can enable or disable the per-minute limit for each AI key; keys without that setting are limited to 30 requests per 60 seconds.
+AI analysis uses a separate key. Issue a standard key from **Hosting dashboard → API 키 관리** at `/host/api/`; it is limited to 30 requests per 60 seconds. Administrators can also issue keys from **Admin panel → AI/모델 설정** and can grant or remove unlimited access for existing AI keys.
 
 Never commit either key to source control or include it in logs. Store keys in environment variables or a secret manager.
 
