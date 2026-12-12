@@ -112,4 +112,4 @@ Catch `RateLimitError` to pause before retrying. Do not retry other errors blind
 
 ## More information
 
-See [the API reference](../docs/HOST_API.md) for Hosting endpoints and [the AI API guide](../docs/AI_API.md) for AI request formats.
+See [the API reference](./docs/HOST_API.md) for Hosting endpoints and [the AI API guide](./docs/AI_API.md) for AI request formats.
