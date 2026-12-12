@@ -10,6 +10,8 @@ AI API는 텍스트와 이미지 분석을 제공합니다. 호스팅 API 키와
 https://api.sicuwave.link/v1
 ```
 
+AI API 키는 [https://host.sicuwave.link/host/api/](https://host.sicuwave.link/host/api/)에서 발급받아야 합니다. 호스팅 API 키와는 별도로 발급되는 인증 정보입니다.
+
 AI API 키를 Bearer 토큰으로 전달합니다. `ai_api_key`를 지정하면 SDK의 `analyze_text()`와 `analyze_image()` 요청에 이 키가 사용됩니다.
 
 ```http

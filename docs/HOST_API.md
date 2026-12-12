@@ -8,6 +8,8 @@ The SDK uses the SICUWAVE Hosting API to query and manage bots, files, and scan 
 https://api.sicuwave.link/v1
 ```
 
+Issue your Hosting API key at [https://host.sicuwave.link/host/api/](https://host.sicuwave.link/host/api/). Select only the permissions your application needs when issuing it.
+
 Send a Hosting API key as a Bearer token:
 
 ```http

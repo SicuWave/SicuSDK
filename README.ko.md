@@ -16,7 +16,7 @@ python -m pip install -e .
 
 ## 인증 정보
 
-호스팅 기능에는 호스팅 API 키를, AI 분석 기능에는 별도의 AI API 키를 사용합니다. 이 SDK는 인증 정보를 사용해 요청을 보내며 키를 생성하거나 관리하지 않습니다.
+호스팅 기능에는 호스팅 API 키를, AI 분석 기능에는 별도의 AI API 키를 사용합니다. 두 키 모두 [https://host.sicuwave.link/host/api/](https://host.sicuwave.link/host/api/)에서 발급받아야 합니다. 이 SDK는 인증 정보를 사용해 요청을 보내며 키를 생성하거나 관리하지 않습니다.
 
 PowerShell에서 호스팅 API 키를 설정합니다.
 
@@ -46,7 +46,7 @@ asyncio.run(main())
 
 ## AI 분석
 
-AI 분석용 키는 호스팅 API 키와 별도로 전달합니다.
+AI API 키는 [https://host.sicuwave.link/host/api/](https://host.sicuwave.link/host/api/)에서 발급받은 뒤, 호스팅 API 키와 별도로 전달합니다.
 
 ```powershell
 $env:SICUWAVE_AI_API_KEY = "<AI API 키>"

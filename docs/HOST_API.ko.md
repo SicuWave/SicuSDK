@@ -8,6 +8,8 @@
 https://api.sicuwave.link/v1
 ```
 
+호스팅 API 키는 [https://host.sicuwave.link/host/api/](https://host.sicuwave.link/host/api/)에서 발급받아야 합니다. 발급 시 애플리케이션에 필요한 권한만 선택하세요.
+
 호스팅 API 키를 Bearer 토큰으로 전달합니다.
 
 ```http

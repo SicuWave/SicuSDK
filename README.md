@@ -16,7 +16,7 @@ Editable mode uses the source in this directory. Omit `-e` for a regular install
 
 ## Credentials
 
-The client uses a Hosting API key for Hosting methods and a separate AI API key for analysis methods. The SDK consumes credentials; it does not create or manage them.
+The client uses a Hosting API key for Hosting methods and a separate AI API key for analysis methods. Both keys must be issued at [https://host.sicuwave.link/host/api/](https://host.sicuwave.link/host/api/). The SDK consumes credentials; it does not create or manage them.
 
 Set the Hosting API key in PowerShell:
 
@@ -46,7 +46,7 @@ The `async with` block closes the HTTP connection when it exits.
 
 ## AI analysis
 
-Set the separate AI API key and pass it to the client:
+Issue the AI API key at [https://host.sicuwave.link/host/api/](https://host.sicuwave.link/host/api/), then set it separately and pass it to the client:
 
 ```powershell
 $env:SICUWAVE_AI_API_KEY = "<AI API key>"

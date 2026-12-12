@@ -10,6 +10,8 @@ The default issuance limit is one active AI API key per account. All non-unlimit
 https://api.sicuwave.link/v1
 ```
 
+Issue your AI API key at [https://host.sicuwave.link/host/api/](https://host.sicuwave.link/host/api/). It is a separate credential from the Hosting API key.
+
 Send the AI API key as a Bearer token. The SDK sets this credential for `analyze_text()` and `analyze_image()` calls when `ai_api_key` is provided.
 
 ```http
