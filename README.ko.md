@@ -112,4 +112,4 @@ asyncio.run(main())
 
 ## 더 알아보기
 
-호스팅 API 경로는 [API 문서](../docs/HOST_API.md)를, AI 요청 형식은 [AI API 안내](../docs/AI_API.md)를 참고하세요.
+호스팅 API 경로는 [API 문서](./docs/HOST_API.md)를, AI 요청 형식은 [AI API 안내](./docs/AI_API.md)를 참고하세요.
